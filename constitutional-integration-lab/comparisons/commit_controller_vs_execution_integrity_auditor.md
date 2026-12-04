@@ -356,7 +356,7 @@ export async function auditExecution(bundle) {
 
 **CREATE NEW:** execution_auditor.ts
 - Extract entire execution integrity auditor from archive
-- Create new execution auditor for CRX runtime
+- Create new execution auditor for PingFyd runtime
 
 ---
 
@@ -425,7 +425,7 @@ export async function auditExecution(bundle) {
 
 **CREATE NEW:** execution_auditor.ts
 - Extract entire execution integrity auditor from archive
-- Create new execution auditor for CRX runtime
+- Create new execution auditor for PingFyd runtime
 
 **EXTEND CRX:** commit_controller.ts
 - Add replay verification from archive
