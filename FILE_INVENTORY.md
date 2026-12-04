@@ -1,7 +1,7 @@
 # FILE_INVENTORY.md
 
 **Scope:** `runtime/kernel/commit-service/src/`  
-**Repository:** `C:\Users\nolan\CRX\runtime` (crx-runtime)  
+**Repository:** `C:\Users\nolan\CRX\runtime` (pingfyd-runtime)  
 **Commit:** `10353c81018792bba3c5043ace8c40e3d71363e5`  
 **Generated:** 2026-06-06T20:04:12Z  
 **Audit ID:** CRX-NORMALIZATION-001
