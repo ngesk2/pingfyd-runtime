@@ -10,7 +10,7 @@
 The repository has multiple parallel event definitions:
 
 ### Stratum A: Database Table (`execution_events` / `events`)
-- **Observed Schema (CRX Runtime):**
+- **Observed Schema (PingFyd Runtime):**
   - Table: `execution_events` (defined in [ledger_schema.sql](file:///C:/Users/nolan/CRX/runtime/kernel/commit-service/src/persistence/ledger_schema.sql))
   - Fields: `event_id SERIAL`, `event_type VARCHAR`, `payload JSONB`, `created_at TIMESTAMP`.
   - Properties: Lacks parent lineage links, lacks actor fields, lacks policy versioning.
