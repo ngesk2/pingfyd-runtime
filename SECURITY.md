@@ -2,7 +2,7 @@
 
 ## Project status
 
-crx-runtime is an early-stage project maintained by one person. It is under
+pingfyd-runtime is an early-stage project maintained by one person. It is under
 active development and has no stable release line. Treat everything here as
 pre-release software.
 
