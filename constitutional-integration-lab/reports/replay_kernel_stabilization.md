@@ -9,9 +9,9 @@
 
 ## EXECUTIVE SUMMARY
 
-**FINDING: NO REPLAY KERNEL EXISTS IN CRX RUNTIME**
+**FINDING: NO REPLAY KERNEL EXISTS IN PINGFYD RUNTIME**
 
-The CRX runtime has NO replay capability. The JS.txt archive contains a complete replay system (`deterministic_replay_harness.js`) that is not integrated into the CRX runtime.
+The PingFyd runtime has NO replay capability. The JS.txt archive contains a complete replay system (`deterministic_replay_harness.js`) that is not integrated into the PingFyd runtime.
 
 **RECOMMENDATION:** Establish replay as center of gravity by extracting and integrating `deterministic_replay_harness.js` as the canonical replay authority.
 
@@ -29,7 +29,7 @@ The CRX runtime has NO replay capability. The JS.txt archive contains a complete
 - Replay determinism guarantees
 
 ### Search Locations
-- CRX runtime: No replay modules found
+- PingFyd runtime: No replay modules found
 - JS.txt archive: `deterministic_replay_harness.js`, `execution_integrity_auditor.js`
 
 ---
@@ -40,13 +40,13 @@ The CRX runtime has NO replay capability. The JS.txt archive contains a complete
 
 | Authority | Location | Primary Authority | Replay Sensitivity | Status |
 |-----------|----------|-------------------|-------------------|--------|
-| None | CRX runtime | N/A | N/A | DOES NOT EXIST |
+| None | PingFyd runtime | N/A | N/A | DOES NOT EXIST |
 | `deterministic_replay_harness.js` | JS.txt archive | replay | CRITICAL | COMPLETE |
 | `execution_integrity_auditor.js` | JS.txt archive | verification | CRITICAL | COMPLETE |
 
-### CRX Runtime Replay Authority: NONE
+### PingFyd Runtime Replay Authority: NONE
 
-**FINDING:** The CRX runtime has NO replay capability.
+**FINDING:** The PingFyd runtime has NO replay capability.
 
 **GAPS:**
 - No replay engine
@@ -158,7 +158,7 @@ The CRX runtime has NO replay capability. The JS.txt archive contains a complete
 
 ### Gap Analysis
 
-| Requirement | CRX Runtime | deterministic_replay_harness.js | execution_integrity_auditor.js |
+| Requirement | PingFyd Runtime | deterministic_replay_harness.js | execution_integrity_auditor.js |
 |-------------|-------------|--------------------------------|--------------------------------|
 | Replay engine | ❌ NO | ✅ YES | ❌ NO |
 | Replay verification | ❌ NO | ✅ YES | ✅ YES |
@@ -191,7 +191,7 @@ The CRX runtime has NO replay capability. The JS.txt archive contains a complete
 
 **ACTION:**
 1. Extract `deterministic_replay_harness.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Integrate as canonical replay authority
 4. Extract `execution_integrity_auditor.js` for replay verification
 5. Integrate replay verification into commit pipeline
@@ -339,7 +339,7 @@ interface DriftReport {
 ### REPLAY KERNEL STABILIZATION STATUS: **REQUIRED**
 
 **Rationale:**
-- CRX runtime has NO replay capability
+- PingFyd runtime has NO replay capability
 - JS.txt archive has complete replay implementation
 - No replay-based verification
 - No replay-based testing
@@ -360,7 +360,7 @@ interface DriftReport {
 
 **PROCEED WITH REPLAY KERNEL STABILIZATION:**
 1. Extract `deterministic_replay_harness.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Integrate as canonical replay authority
 4. Extract `execution_integrity_auditor.js` for replay verification
 5. Integrate replay verification into commit pipeline
@@ -376,7 +376,7 @@ interface DriftReport {
 
 Proceed to **PHASE F: Constitutional Kernel Purity Enforcement**
 - Separate kernel authorities from infrastructure adapters
-- Identify infrastructure dependencies in CRX runtime
+- Identify infrastructure dependencies in PingFyd runtime
 - Establish pure kernel authorities
 - Eliminate infra-owned logic
 
