@@ -21,9 +21,9 @@ Replay and Witness are execution validation components that sit outside the pure
 
 ## 2. Capability Status
 
-- **Canonicalization:** **Fully exists** in `JS.txt`; **partially exists** in CRX runtime.
-- **Fingerprinting:** **Fully exists** in `JS.txt`; **partially exists** in CRX runtime.
+- **Canonicalization:** **Fully exists** in `JS.txt`; **partially exists** in PingFyd runtime.
+- **Fingerprinting:** **Fully exists** in `JS.txt`; **partially exists** in PingFyd runtime.
 - **Identity:** **Missing entirely** (spec-only; needs to be designed).
-- **Lineage:** **Fully exists** in `JS.txt`; **partially exists** in CRX runtime.
-- **Replay:** **Fully exists** in `JS.txt`; **missing entirely** from CRX runtime.
-- **Witness:** **Fully exists** in `JS.txt`; **missing entirely** from CRX runtime.\n
+- **Lineage:** **Fully exists** in `JS.txt`; **partially exists** in PingFyd runtime.
+- **Replay:** **Fully exists** in `JS.txt`; **missing entirely** from PingFyd runtime.
+- **Witness:** **Fully exists** in `JS.txt`; **missing entirely** from PingFyd runtime.\n
