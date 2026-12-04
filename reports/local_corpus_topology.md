@@ -30,7 +30,7 @@ C:\Users\nolan\
 ├── CRX\  [ACTIVE WORKSPACE — NOT A GIT REPO]
 │   ├── AGENT.md (13,529 bytes)
 │   ├── CRX_CONSTITUTION.md (22,885 bytes)
-│   ├── runtime\ [GIT: github.com/ngesk2/crx-runtime.git — audit-hardening branch]
+│   ├── runtime\ [GIT: github.com/ngesk2/pingfyd-runtime.git — audit-hardening branch]
 │   │   └── kernel\commit-service\src\ (12 .ts/.sql files, ~179 LOC)
 │   ├── knowledge\ [GIT: no remote — master branch]
 │   │   └── authoritative\ (35+ .md files + claim.schema.json + decision.schema.json)
@@ -43,7 +43,7 @@ C:\Users\nolan\
 ├── constitutional-integration-lab\  [ANALYSIS WORKSPACE — NOT A GIT REPO]
 │   ├── extracted\
 │   │   ├── js_txt\ (59 .js files — extracted from JS.txt)
-│   │   ├── runtime\ (12 .ts/.sql files — copy of CRX runtime)
+│   │   ├── runtime\ (12 .ts/.sql files — copy of PingFyd runtime)
 │   │   └── schemas\ (11 JSON/SQL schema files)
 │   ├── comparisons\ (6 comparison reports)
 │   ├── reports\ (17 phase-based analysis reports PHASE A through PHASE G+)
@@ -88,7 +88,7 @@ C:\Users\nolan\
 | Component | Git | Remote | Connected To |
 |-----------|-----|--------|-------------|
 | CRX root | NO | — | Assembly of sub-repos |
-| CRX/runtime | YES | github.com/ngesk2/crx-runtime.git | GitHub |
+| CRX/runtime | YES | github.com/ngesk2/pingfyd-runtime.git | GitHub |
 | CRX/knowledge | YES | None | Isolated |
 | CRX/vos | YES | None | Isolated |
 | Integration Lab | NO | — | None (extracted copies) |
@@ -104,9 +104,9 @@ C:\Users\nolan\
 
 ```
 Codex Archive (JS.txt) ──extracted──► Integration Lab (js_txt/)
-Integration Lab (comparisons/) ──analyzes──► CRX Runtime (runtime/)
-CascadeProjects (canonical-event-envelope.json) ──should-define──► CRX Runtime (event_log.ts)
-Codex 2026-06-04 (constitutional-state.schema.json) ──should-define──► CRX Runtime (state)
+Integration Lab (comparisons/) ──analyzes──► PingFyd Runtime (runtime/)
+CascadeProjects (canonical-event-envelope.json) ──should-define──► PingFyd Runtime (event_log.ts)
+Codex 2026-06-04 (constitutional-state.schema.json) ──should-define──► PingFyd Runtime (state)
 ```
 
 ---
