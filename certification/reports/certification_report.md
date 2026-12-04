@@ -200,7 +200,7 @@ The constitutional replay kernel has successfully completed FCA-10.5, FCA-11, an
 
 **Git Status:** Clean  
 **Branch:** main  
-**Remote:** https://github.com/ngesk2/crx-runtime.git  
+**Remote:** https://github.com/ngesk2/pingfyd-runtime.git  
 **Merge Conflicts:** 0  
 **Unstaged Constitutional Files:** 0
 
