@@ -100,7 +100,7 @@ The runtime boot audit assumes the existence of runtime infrastructure with star
 ## NEXT STEPS
 
 Proceed to **PHASE B: Event Authority Consolidation**
-- Audit event schemas across CRX runtime and JS.txt archive
+- Audit event schemas across PingFyd runtime and JS.txt archive
 - Establish ONE canonical event authority
 - Eliminate duplicate event definitions
 - Ensure replay-safe event model
