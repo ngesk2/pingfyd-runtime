@@ -70,12 +70,12 @@
 **CANONICAL AUTHORITY:** `canonical_fingerprint_service.js` (JS.txt)
 
 **DUPLICATE AUTHORITIES:**
-- `identity_engine.ts` (CRX runtime)
-- `canonical_engine.ts` (CRX runtime)
+- `identity_engine.ts` (PingFyd runtime)
+- `canonical_engine.ts` (PingFyd runtime)
 
 **EXTRACTION PLAN:**
 1. Extract `canonical_fingerprint_service.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace CRX fingerprint implementations
 4. Implement domain-separated fingerprinting
 
@@ -92,7 +92,7 @@
 **CANONICAL AUTHORITY:** `formal_invariant_graph_verifier.js` (JS.txt)
 
 **DUPLICATE AUTHORITIES:**
-- `dag_validator.ts` (CRX runtime)
+- `dag_validator.ts` (PingFyd runtime)
 - `structural_graph_builder.js` (JS.txt)
 - `snapshot_lineage_integrity_guard.js` (JS.txt)
 
@@ -110,7 +110,7 @@
 
 **STATUS:** COMPLETE — STABILIZATION REQUIRED
 
-**FINDING:** CRX runtime has NO replay capability. JS.txt archive has complete replay implementation.
+**FINDING:** PingFyd runtime has NO replay capability. JS.txt archive has complete replay implementation.
 
 **CANONICAL AUTHORITY:** `deterministic_replay_harness.js` (JS.txt)
 
@@ -130,7 +130,7 @@
 
 **STATUS:** COMPLETE — ENFORCEMENT REQUIRED
 
-**FINDING:** CRX runtime has infrastructure dependencies (Express, PostgreSQL). JS.txt modules are PURE.
+**FINDING:** PingFyd runtime has infrastructure dependencies (Express, PostgreSQL). JS.txt modules are PURE.
 
 **PURE KERNEL MODULES:** All 59 JS.txt modules
 
