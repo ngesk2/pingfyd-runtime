@@ -272,7 +272,7 @@ Phase 4 (new build, depends on Phase 2):
 
 ```
 CRX/ (filesystem assembly, NOT a git repo)
-├── runtime/ (git: github.com/ngesk2/crx-runtime.git, 179 LOC, 12 files)
+├── runtime/ (git: github.com/ngesk2/pingfyd-runtime.git, 179 LOC, 12 files)
 ├── knowledge/ (git: no remote, 35+ .md files)
 ├── vos/ (git: no remote, COS constitution)
 ├── constitutional-integration-lab/ (NOT git, analysis workspace)
