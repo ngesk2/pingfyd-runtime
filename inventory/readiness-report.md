@@ -11,7 +11,7 @@
 | Domain | Canonical | Classification |
 |--------|-----------|----------------|
 | Repository root | `C:\Users\nolan\CRX` | FACT (user-declared) |
-| Runtime code | `CRX/runtime/` → `ngesk2/crx-runtime` | FACT |
+| Runtime code | `CRX/runtime/` → `ngesk2/pingfyd-runtime` | FACT |
 | Constitutional docs | `CRX/knowledge/authoritative/` | INFERENCE (per AGENT.md P2–P5) |
 | Governance process | `CRX/vos/cos/CONSTITUTION.md` | INFERENCE (per AGENT.md P3) |
 | Agent directive | `CRX/AGENT.md` | FACT (declared P1) |
