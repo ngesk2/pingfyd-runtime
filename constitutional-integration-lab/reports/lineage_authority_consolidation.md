@@ -12,7 +12,7 @@
 **FINDING: COMPETING LINEAGE SYSTEMS EXIST**
 
 Multiple lineage systems exist:
-1. **CRX Runtime:** `dag_validator.ts` (minimal, shallow validation)
+1. **PingFyd Runtime:** `dag_validator.ts` (minimal, shallow validation)
 2. **JS.txt Archive:** `formal_invariant_graph_verifier.js` (complete, full cycle detection, graph fingerprinting)
 3. **JS.txt Archive:** `structural_graph_builder.js` (deterministic structural identity)
 4. **JS.txt Archive:** `snapshot_lineage_integrity_guard.js` (snapshot lineage validation)
@@ -33,7 +33,7 @@ Multiple lineage systems exist:
 - Invariant verification
 
 ### Search Locations
-- CRX runtime: `dag_validator.ts`
+- PingFyd runtime: `dag_validator.ts`
 - JS.txt archive: `formal_invariant_graph_verifier.js`, `structural_graph_builder.js`, `snapshot_lineage_integrity_guard.js`
 
 ---
@@ -44,12 +44,12 @@ Multiple lineage systems exist:
 
 | Authority | Location | Primary Authority | Replay Sensitivity | Status |
 |-----------|----------|-------------------|-------------------|--------|
-| `dag_validator.ts` | CRX runtime | lineage | MEDIUM | MINIMAL |
+| `dag_validator.ts` | PingFyd runtime | lineage | MEDIUM | MINIMAL |
 | `formal_invariant_graph_verifier.js` | JS.txt archive | invariant + lineage | HIGH | COMPLETE |
 | `structural_graph_builder.js` | JS.txt archive | lineage + canonicalization | HIGH | COMPLETE |
 | `snapshot_lineage_integrity_guard.js` | JS.txt archive | lineage + verification | HIGH | COMPLETE |
 
-### CRX Runtime Lineage Authority: `dag_validator.ts`
+### PingFyd Runtime Lineage Authority: `dag_validator.ts`
 
 **MODULE:** `runtime/kernel/commit-service/src/validation/dag_validator.ts`
 
@@ -241,11 +241,11 @@ Multiple lineage systems exist:
 
 **ACTION:**
 1. Extract `formal_invariant_graph_verifier.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `dag_validator.ts` with consolidated lineage authority
 4. Extract `structural_graph_builder.js` for structural identity
 5. Extract `snapshot_lineage_integrity_guard.js` for snapshot lineage
-6. Deprecate CRX runtime lineage implementations
+6. Deprecate PingFyd runtime lineage implementations
 7. Maintain backward compatibility for existing lineage validation
 
 ### STEP 3: Implement Full Cycle Detection
@@ -373,9 +373,9 @@ const FORBIDDEN_EDGES = [
 
 **Rationale:**
 - Multiple lineage systems exist
-- CRX runtime implementation lacks full cycle detection
-- CRX runtime implementation lacks graph fingerprinting
-- CRX runtime implementation lacks invariant topology binding
+- PingFyd runtime implementation lacks full cycle detection
+- PingFyd runtime implementation lacks graph fingerprinting
+- PingFyd runtime implementation lacks invariant topology binding
 - JS.txt archive has complete lineage validation implementation
 - No single canonical lineage authority
 
@@ -392,7 +392,7 @@ const FORBIDDEN_EDGES = [
 
 **PROCEED WITH LINEAGE AUTHORITY CONSOLIDATION:**
 1. Extract `formal_invariant_graph_verifier.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `dag_validator.ts` with consolidated lineage authority
 4. Extract `structural_graph_builder.js` for structural identity
 5. Extract `snapshot_lineage_integrity_guard.js` for snapshot lineage
