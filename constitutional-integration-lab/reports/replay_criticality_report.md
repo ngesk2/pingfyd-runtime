@@ -7,7 +7,7 @@
 
 ---
 
-## CRX Runtime Authorities
+## PingFyd Runtime Authorities
 
 ### canonical_engine.ts
 
@@ -223,15 +223,15 @@
 - CRX dag_validator.ts: No indirect cycle detection (CRITICAL)
 - CRX event_log.ts: No event envelope structure (CRITICAL)
 - CRX commit_controller.ts: No replay verification (CRITICAL)
-- CRX runtime: No replay system (CRITICAL)
-- CRX runtime: No execution integrity auditor (CRITICAL)
-- CRX runtime: No structural graph builder (CRITICAL)
-- CRX runtime: No snapshot lineage integrity guard (CRITICAL)
+- PingFyd runtime: No replay system (CRITICAL)
+- PingFyd runtime: No execution integrity auditor (CRITICAL)
+- PingFyd runtime: No structural graph builder (CRITICAL)
+- PingFyd runtime: No snapshot lineage integrity guard (CRITICAL)
 
 **REUSE BEFORE CREATE OPPORTUNITIES:**
 - canonical_fingerprint_service.js: Reuse for domain separation in canonical_engine.ts and identity_engine.ts
-- deterministic_replay_harness.js: Reuse for replay system in CRX runtime
+- deterministic_replay_harness.js: Reuse for replay system in PingFyd runtime
 - formal_invariant_graph_verifier.js: Reuse for indirect cycle detection in dag_validator.ts
-- execution_integrity_auditor.js: Reuse for execution integrity auditing in CRX runtime
-- structural_graph_builder.js: Reuse for structural graph building in CRX runtime
-- snapshot_lineage_integrity_guard.js: Reuse for snapshot lineage integrity guarding in CRX runtime
+- execution_integrity_auditor.js: Reuse for execution integrity auditing in PingFyd runtime
+- structural_graph_builder.js: Reuse for structural graph building in PingFyd runtime
+- snapshot_lineage_integrity_guard.js: Reuse for snapshot lineage integrity guarding in PingFyd runtime
