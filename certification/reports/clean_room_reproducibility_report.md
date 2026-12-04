@@ -17,8 +17,8 @@ npm test
 Since the constitutional replay kernel has zero dependencies, the clean-room procedure is simplified:
 
 ```bash
-git clone https://github.com/ngesk2/crx-runtime.git
-cd crx-runtime
+git clone https://github.com/ngesk2/pingfyd-runtime.git
+cd pingfyd-runtime
 # No npm ci required - zero dependencies
 # Run TypeScript compilation (if needed)
 npx tsc --project tsconfig.json
