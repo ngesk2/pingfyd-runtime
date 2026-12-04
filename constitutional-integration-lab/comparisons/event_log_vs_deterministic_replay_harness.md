@@ -253,7 +253,7 @@ export async function runDeterministicReplay({
 
 **CREATE NEW:** replay_engine.ts
 - Extract entire replay system from archive
-- Create new replay engine for CRX runtime
+- Create new replay engine for PingFyd runtime
 
 ---
 
@@ -320,7 +320,7 @@ export async function runDeterministicReplay({
 
 **CREATE NEW:** replay_engine.ts
 - Extract entire replay system from archive
-- Create new replay engine for CRX runtime
+- Create new replay engine for PingFyd runtime
 
 **EXTEND CRX:** event_log.ts
 - Add event envelope structure
