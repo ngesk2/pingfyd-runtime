@@ -1,6 +1,6 @@
 # File-Level Action Plan
 
-## CRX Runtime Files
+## PingFyd Runtime Files
 
 **server.ts**
 - **ACTION:** KEEP
@@ -128,13 +128,13 @@
 
 **Merkle anchor files**
 - **ACTION:** QUARANTINE
-- **REASON:** Not applicable to CRX runtime (educational-specific)
+- **REASON:** Not applicable to PingFyd runtime (educational-specific)
 - **TARGET:** temporary/quarantine/merkle_anchor/
 - **RISK:** NONE
 
 **Plugin system files**
 - **ACTION:** QUARANTINE
-- **REASON:** Not applicable to CRX runtime (no plugin system)
+- **REASON:** Not applicable to PingFyd runtime (no plugin system)
 - **TARGET:** temporary/quarantine/plugin_system/
 - **RISK:** NONE
 
