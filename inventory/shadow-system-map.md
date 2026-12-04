@@ -13,7 +13,7 @@ CANONICAL (FACT — user-declared)
 └── C:\Users\nolan\CRX
     ├── knowledge/   [.git master, no remote]
     ├── vos/         [.git main, no remote]
-    ├── runtime/     [.git → github.com/ngesk2/crx-runtime]
+    ├── runtime/     [.git → github.com/ngesk2/pingfyd-runtime]
     ├── agents/      [no .git]
     ├── reports/     [forensic record]
     └── inventory/   [discovery artifacts]
@@ -35,7 +35,7 @@ SHADOW (discovery sources — NOT authority)
 | `C:\Users\nolan\CRX` | NO | — | **YES** (filesystem root) | FACT |
 | `CRX/knowledge` | YES | None | Partial (docs) | FACT |
 | `CRX/vos` | YES | None | Partial (governance) | FACT |
-| `CRX/runtime` | YES | ngesk2/crx-runtime | Partial (code) | FACT |
+| `CRX/runtime` | YES | ngesk2/pingfyd-runtime | Partial (code) | FACT |
 | `CascadeProjects` | NO | — | NO | FACT |
 | `constitutional-integration-lab` | NO | — | NO | FACT |
 | `ai-stack` | NO | — | NO | FACT |
