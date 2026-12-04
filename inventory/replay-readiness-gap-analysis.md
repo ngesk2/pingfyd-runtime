@@ -51,7 +51,7 @@
 
 ## Executable Component Status
 
-| Component | Specified | Implemented (CRX runtime) | Archived (JS.txt) | Gap |
+| Component | Specified | Implemented (PingFyd runtime) | Archived (JS.txt) | Gap |
 |-----------|-----------|---------------------------|-------------------|-----|
 | Replay engine | YES | NO | partial harness | **CRITICAL** |
 | Double execution | YES | NO | harness dep | **CRITICAL** |
