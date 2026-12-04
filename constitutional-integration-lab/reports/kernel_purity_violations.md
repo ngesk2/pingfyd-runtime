@@ -7,7 +7,7 @@
 
 ---
 
-## CRX Runtime Violations
+## PingFyd Runtime Violations
 
 ### server.ts
 
@@ -286,27 +286,27 @@ export async function auditExecution(bundle) {
 - agent state: 0
 
 **BY SEVERITY:**
-- CRITICAL: 7 (all CRX runtime files have critical infra dependencies)
+- CRITICAL: 7 (all PingFyd runtime files have critical infra dependencies)
 - HIGH: 0
 - MEDIUM: 0
 - LOW: 0
 
 **BY REPLAY_RISK:**
-- CRITICAL: 7 (all CRX runtime files have critical replay risk)
+- CRITICAL: 7 (all PingFyd runtime files have critical replay risk)
 - HIGH: 0
 - MEDIUM: 0
 - LOW: 4 (canonical_fingerprint_service.js, deterministic_replay_harness.js, formal_invariant_graph_verifier.js, execution_integrity_auditor.js)
 
 **KERNEL PURITY STATUS:**
-- CRX Runtime: NOT PURE - 7 violations, all critical
+- PingFyd Runtime: NOT PURE - 7 violations, all critical
 - JS.txt Archive: PURE - 0 violations, all modules are pure functions
 
 **CRITICAL FINDINGS:**
-- CRX runtime is completely infra-coupled (Express + PostgreSQL)
-- No pure kernel authorities exist in CRX runtime
-- All constitutional logic in CRX runtime depends on external infrastructure
+- PingFyd runtime is completely infra-coupled (Express + PostgreSQL)
+- No pure kernel authorities exist in PingFyd runtime
+- All constitutional logic in PingFyd runtime depends on external infrastructure
 - JS.txt archive contains pure kernel authorities that can be reused
-- CRX runtime needs architectural separation to achieve kernel purity
+- PingFyd runtime needs architectural separation to achieve kernel purity
 
 **RECOMMENDATIONS:**
 - Extract pure kernel authorities from JS.txt archive
