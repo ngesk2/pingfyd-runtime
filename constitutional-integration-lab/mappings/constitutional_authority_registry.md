@@ -11,7 +11,7 @@
 
 | Source | Artifacts Registered |
 |--------|---------------------|
-| CRX Runtime | 12 TypeScript/SQL production files |
+| PingFyd Runtime | 12 TypeScript/SQL production files |
 | JS.txt (extracted) | 59 JavaScript modules |
 | MCP0.txt | 0 executable modules (design tree only) |
 | CascadeProjects | 3 schema/SQL authorities |
@@ -20,7 +20,7 @@
 
 ---
 
-## CRX Runtime Authorities
+## PingFyd Runtime Authorities
 
 ### `canonical_engine.ts`
 
@@ -226,7 +226,7 @@ CRX dag_validator.ts → commit_controller.ts
 CRX event_log.ts → commit_controller.ts (via pool/db.ts)
 ```
 
-**No edge exists** between CRX runtime TypeScript and JS.txt archive modules at runtime — they are isolated copies.
+**No edge exists** between PingFyd runtime TypeScript and JS.txt archive modules at runtime — they are isolated copies.
 
 ---
 
