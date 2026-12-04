@@ -34,7 +34,7 @@ Duplicate constitutional authorities exist across:
 - Duplicate audit systems
 
 ### Search Locations
-- CRX runtime: All TypeScript modules
+- PingFyd runtime: All TypeScript modules
 - JS.txt archive: All 59 JavaScript modules
 - External schemas: All JSON schemas
 
@@ -76,15 +76,15 @@ Duplicate constitutional authorities exist across:
 **CANONICAL AUTHORITY:** `canonical_fingerprint_service.js` (JS.txt)
 
 **DUPLICATE AUTHORITIES:**
-- `identity_engine.ts` (CRX runtime)
-- `canonical_engine.ts` (CRX runtime)
+- `identity_engine.ts` (PingFyd runtime)
+- `canonical_engine.ts` (PingFyd runtime)
 
 **COLLAPSE PLAN (from PHASE C):**
 1. Extract `canonical_fingerprint_service.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `identity_engine.ts` with consolidated fingerprint authority
 4. Replace `canonical_engine.ts` with consolidated canonicalization authority
-5. Deprecate CRX runtime fingerprint implementations
+5. Deprecate PingFyd runtime fingerprint implementations
 6. Maintain backward compatibility for existing artifact_id format
 
 ### Duplicate Lineage Systems
@@ -92,15 +92,15 @@ Duplicate constitutional authorities exist across:
 **CANONICAL AUTHORITY:** `formal_invariant_graph_verifier.js` (JS.txt)
 
 **DUPLICATE AUTHORITIES:**
-- `dag_validator.ts` (CRX runtime)
+- `dag_validator.ts` (PingFyd runtime)
 
 **COLLAPSE PLAN (from PHASE D):**
 1. Extract `formal_invariant_graph_verifier.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `dag_validator.ts` with consolidated lineage authority
 4. Extract `structural_graph_builder.js` for structural identity
 5. Extract `snapshot_lineage_integrity_guard.js` for snapshot lineage
-6. Deprecate CRX runtime lineage implementations
+6. Deprecate PingFyd runtime lineage implementations
 7. Maintain backward compatibility for existing lineage validation
 
 ### Duplicate Validators
@@ -108,7 +108,7 @@ Duplicate constitutional authorities exist across:
 **CANONICAL AUTHORITY:** `formal_invariant_graph_verifier.js` (JS.txt)
 
 **DUPLICATE AUTHORITIES:**
-- `dag_validator.ts` (CRX runtime)
+- `dag_validator.ts` (PingFyd runtime)
 - `plugin_contract_validator.js` (JS.txt)
 - `merkle_anchor_chain_validator.js` (JS.txt)
 
@@ -120,10 +120,10 @@ Duplicate constitutional authorities exist across:
 
 ### Duplicate Persistence Contracts
 
-**CANONICAL AUTHORITY:** `artifact_store.ts` + `lineage_store.ts` (CRX runtime)
+**CANONICAL AUTHORITY:** `artifact_store.ts` + `lineage_store.ts` (PingFyd runtime)
 
 **DUPLICATE AUTHORITIES:**
-- `ledger_schema.sql` (CRX runtime)
+- `ledger_schema.sql` (PingFyd runtime)
 
 **COLLAPSE PLAN:**
 1. Consolidate `ledger_schema.sql` into TypeScript stores
