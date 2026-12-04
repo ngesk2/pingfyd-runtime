@@ -139,7 +139,7 @@ The proposed directory tree in MCP0.txt maps to the empty shell directories in t
 |----------|-----|--------|--------|---------|--------|
 | `knowledge/` | YES | None | master | 3 | Clean |
 | `vos/` | YES | None | main | 2 | Clean |
-| `runtime/` | YES | github.com/ngesk2/crx-runtime.git | audit-hardening | 6 (ahead by 3) | Clean |
+| `runtime/` | YES | github.com/ngesk2/pingfyd-runtime.git | audit-hardening | 6 (ahead by 3) | Clean |
 
 **CRX root is NOT a git repository.** It is a filesystem assembly of 3 independent sub-repos.
 
@@ -325,11 +325,11 @@ The JS.txt archive contains:
 - 12+ additional Merkle anchor chain modules
 - 5 cross-anchor drift modules
 
-These implementations exist in the extracted JS tree at `constitutional-integration-lab/extracted/js_txt/` but have **not been integrated** into the active CRX runtime.
+These implementations exist in the extracted JS tree at `constitutional-integration-lab/extracted/js_txt/` but have **not been integrated** into the active PingFyd runtime.
 
 ### 2. Active Runtime Is a Minimal Skeleton
 
-**FACT.** The active CRX runtime (179 LOC across 12 TypeScript/SQL files) is a **commit-and-store pipeline**, not a constitutional kernel. It can:
+**FACT.** The active PingFyd runtime (179 LOC across 12 TypeScript/SQL files) is a **commit-and-store pipeline**, not a constitutional kernel. It can:
 - Accept HTTP POST requests with artifacts
 - Compute SHA-256 identity hashes
 - Validate direct self-loops in lineage
@@ -360,8 +360,8 @@ No integration path currently exists between these three layers.
 | System | Location | Domain Separation | Verification | Status |
 |--------|----------|-------------------|--------------|--------|
 | `canonical_fingerprint_service.js` | JS.txt archive | ✅ YES (14 domains) | ✅ YES (`verifyFingerprint`) | COMPLETE |
-| `identity_engine.ts` | CRX runtime | ❌ NO | ❌ NO | MINIMAL |
-| `canonical_engine.ts` | CRX runtime | ❌ NO | ❌ NO | MINIMAL |
+| `identity_engine.ts` | PingFyd runtime | ❌ NO | ❌ NO | MINIMAL |
+| `canonical_engine.ts` | PingFyd runtime | ❌ NO | ❌ NO | MINIMAL |
 | `domain_lockfile_fingerprint_guard.js` | JS.txt archive | ✅ YES | ✅ YES | DOMAIN-SPECIFIC |
 
 ### 5. Competing Lineage Validation Systems
@@ -369,7 +369,7 @@ No integration path currently exists between these three layers.
 | System | Location | Full Cycle Detection | Graph Fingerprinting | Status |
 |--------|----------|---------------------|---------------------|--------|
 | `formal_invariant_graph_verifier.js` | JS.txt archive | ✅ YES (DFS) | ✅ YES | COMPLETE |
-| `dag_validator.ts` | CRX runtime | ❌ NO (direct only) | ❌ NO | MINIMAL |
+| `dag_validator.ts` | PingFyd runtime | ❌ NO (direct only) | ❌ NO | MINIMAL |
 
 ### 6. Event Schema Fragmentation
 
@@ -379,7 +379,7 @@ No integration path currently exists between these three layers.
 | `audit-event.schema.json` | CRX/vos | ✅ | ❌ | ✅ | ❌ |
 | `claim.schema.json` | CRX/knowledge | ✅ | ❌ | ❌ | ❌ |
 | `decision.schema.json` | CRX/knowledge | ✅ | ❌ | ❌ | ❌ |
-| `event_log.ts` (CRX runtime) | CRX runtime | ❌ | ❌ | ❌ | ❌ |
+| `event_log.ts` (PingFyd runtime) | PingFyd runtime | ❌ | ❌ | ❌ | ❌ |
 | `init-db.sql` (integration lab) | Integration lab | ✅ (UUID) | ❌ | ✅ (JSONB) | ✅ (timestamp) |
 
 ### 7. Empty Shell Directories
