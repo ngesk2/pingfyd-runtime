@@ -4,7 +4,7 @@
 
 **NONE FOUND**
 
-No exact duplicate files found in CRX runtime.
+No exact duplicate files found in PingFyd runtime.
 
 ---
 
