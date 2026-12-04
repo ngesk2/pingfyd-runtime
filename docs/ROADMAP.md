@@ -4,7 +4,7 @@ Every item on this page traces to something in the repository record or to an ex
 
 ## Name under review
 
-The repository name `crx-runtime` is under review by its owner. No replacement name has been chosen and no rename is scheduled. Until the owner decides, the name stays.
+The repository name `pingfyd-runtime` is under review by its owner. No replacement name has been chosen and no rename is scheduled. Until the owner decides, the name stays.
 Source: owner note, recorded with the documentation pass of December 2026.
 
 ## Documentation build-out (this pass)
