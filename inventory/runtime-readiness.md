@@ -14,7 +14,7 @@ No code written. Audit only.
 |-------|-------|
 | Path | `C:\Users\nolan\CRX\runtime` |
 | Branch | `audit-hardening` (ahead of origin by 3) |
-| Remote | `https://github.com/ngesk2/crx-runtime.git` |
+| Remote | `https://github.com/ngesk2/pingfyd-runtime.git` |
 | Entrypoint | `kernel/commit-service/src/server.ts` |
 
 ---
