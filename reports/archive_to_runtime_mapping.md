@@ -140,7 +140,7 @@
 
 ### Modules That Exist Only in Archive (Not in Runtime)
 
-These 59 JS.txt modules have NO equivalent in the active CRX runtime:
+These 59 JS.txt modules have NO equivalent in the active PingFyd runtime:
 
 **Replay (1):** deterministic_replay_harness.js
 
