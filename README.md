@@ -1,4 +1,4 @@
-# crx-runtime
+# pingfyd-runtime
 Deterministic replay kernel for PingFyd's evidence and knowledge systems.
 ## What it is
 A constitutional replay kernel: every commit is evidence, and the system is built to be replayed and audited rather than trusted on assertion. The frozen object model defines seven concepts: Identity, Object, Placement, Host, Owner, Revocation, Witness.
