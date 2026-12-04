@@ -2,7 +2,7 @@
 **Version:** Pre-Replay Execution  
 **Classification:** Forensics (Read-Only)
 
-This matrix documents the pairings and behavioral overlap between CRX runtime and JS.txt archived modules.
+This matrix documents the pairings and behavioral overlap between PingFyd runtime and JS.txt archived modules.
 
 ---
 
