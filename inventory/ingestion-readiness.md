@@ -74,7 +74,7 @@ No ingestion performed. Inventory only.
 | gh CLI | NOT installed | FACT |
 | GitHub Desktop | NOT installed | FACT |
 | SSH keys | ~/.ssh absent | FACT |
-| Remote read (crx-runtime) | Succeeds | FACT |
+| Remote read (pingfyd-runtime) | Succeeds | FACT |
 | GitHub API tokens | **UNKNOWN** (no .env in CRX) | UNKNOWN |
 | Credential Manager | No explicit github.com target | FACT |
 
