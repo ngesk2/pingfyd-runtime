@@ -12,7 +12,7 @@
 **FINDING: COMPETING FINGERPRINT SYSTEMS EXIST**
 
 Two competing fingerprint systems exist:
-1. **CRX Runtime:** `identity_engine.ts` + `canonical_engine.ts` (minimal, no domain separation)
+1. **PingFyd Runtime:** `identity_engine.ts` + `canonical_engine.ts` (minimal, no domain separation)
 2. **JS.txt Archive:** `canonical_fingerprint_service.js` (complete, domain-separated, with verification)
 
 **RECOMMENDATION:** Extract and consolidate into ONE canonical fingerprint authority using `canonical_fingerprint_service.js` as the foundation.
@@ -30,7 +30,7 @@ Two competing fingerprint systems exist:
 - Fingerprint domains
 
 ### Search Locations
-- CRX runtime: `identity_engine.ts`, `canonical_engine.ts`
+- PingFyd runtime: `identity_engine.ts`, `canonical_engine.ts`
 - JS.txt archive: `canonical_fingerprint_service.js`
 
 ---
@@ -41,11 +41,11 @@ Two competing fingerprint systems exist:
 
 | Authority | Location | Primary Authority | Replay Sensitivity | Status |
 |-----------|----------|-------------------|-------------------|--------|
-| `identity_engine.ts` | CRX runtime | identity | HIGH | MINIMAL |
-| `canonical_engine.ts` | CRX runtime | canonicalization | HIGH | MINIMAL |
+| `identity_engine.ts` | PingFyd runtime | identity | HIGH | MINIMAL |
+| `canonical_engine.ts` | PingFyd runtime | canonicalization | HIGH | MINIMAL |
 | `canonical_fingerprint_service.js` | JS.txt archive | canonicalization + identity | CRITICAL | COMPLETE |
 
-### CRX Runtime Fingerprint Authority: `identity_engine.ts`
+### PingFyd Runtime Fingerprint Authority: `identity_engine.ts`
 
 **MODULE:** `runtime/kernel/commit-service/src/engines/identity_engine.ts`
 
@@ -82,7 +82,7 @@ Two competing fingerprint systems exist:
 - No circular reference detection
 - No fingerprint verification
 
-### CRX Runtime Canonicalization Authority: `canonical_engine.ts`
+### PingFyd Runtime Canonicalization Authority: `canonical_engine.ts`
 
 **MODULE:** `runtime/kernel/commit-service/src/engines/canonical_engine.ts`
 
@@ -222,10 +222,10 @@ Two competing fingerprint systems exist:
 
 **ACTION:**
 1. Extract `canonical_fingerprint_service.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `identity_engine.ts` with consolidated fingerprint authority
 4. Replace `canonical_engine.ts` with consolidated canonicalization authority
-5. Deprecate CRX runtime fingerprint implementations
+5. Deprecate PingFyd runtime fingerprint implementations
 6. Maintain backward compatibility for existing artifact_id format
 
 ### STEP 3: Implement Domain Separation
@@ -326,9 +326,9 @@ interface CanonicalizationOptions {
 
 **Rationale:**
 - Two competing fingerprint systems exist
-- CRX runtime implementations lack domain separation
-- CRX runtime implementations lack hash verification
-- CRX runtime implementations lack error handling
+- PingFyd runtime implementations lack domain separation
+- PingFyd runtime implementations lack hash verification
+- PingFyd runtime implementations lack error handling
 - JS.txt archive has complete fingerprint implementation
 - No single canonical fingerprint authority
 
@@ -345,7 +345,7 @@ interface CanonicalizationOptions {
 
 **PROCEED WITH FINGERPRINT AUTHORITY EXTRACTION:**
 1. Extract `canonical_fingerprint_service.js` from JS.txt archive
-2. Adapt to CRX runtime (TypeScript conversion if needed)
+2. Adapt to PingFyd runtime (TypeScript conversion if needed)
 3. Replace `identity_engine.ts` with consolidated fingerprint authority
 4. Replace `canonical_engine.ts` with consolidated canonicalization authority
 5. Implement domain-separated fingerprinting for all operations
