@@ -2,7 +2,7 @@
 ## Infrastructure Collapse Plan
 
 **Audit Date:** 2025-01-08
-**Target:** `/crx-runtime/infra` (conceptual target)
+**Target:** `/pingfyd-runtime/infra` (conceptual target)
 **Repository:** CRX Constitutional Specification Repository
 
 ---
@@ -81,7 +81,7 @@ The CRX repository contains:
 **Rationale:**
 - The CRX repository is a **constitutional specification repository**, not a runtime infrastructure repository
 - No infrastructure files exist to collapse
-- The target `/crx-runtime/infra` is a **conceptual target**, not a physical directory
+- The target `/pingfyd-runtime/infra` is a **conceptual target**, not a physical directory
 - The repository contains only constitutional specifications, embedded JavaScript modules, and legacy code
 
 ### IMPLICATIONS
@@ -104,7 +104,7 @@ The infrastructure collapse phase assumes the existence of runtime infrastructur
 ## NEXT STEPS
 
 Proceed to **PHASE B: Event Authority Consolidation**
-- Audit event schemas across CRX runtime and JS.txt archive
+- Audit event schemas across PingFyd runtime and JS.txt archive
 - Establish ONE canonical event authority
 - Eliminate duplicate event definitions
 - Ensure replay-safe event model
