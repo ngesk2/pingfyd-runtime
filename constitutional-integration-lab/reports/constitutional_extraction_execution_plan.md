@@ -21,7 +21,7 @@
 | snapshot_lineage_integrity_guard.js | extracted/js_txt/snapshot_lineage_integrity_guard.js | Create new CRX snapshot_lineage_guard.ts | HIGH |
 | authority_boundary_prover.js | extracted/js_txt/authority_boundary_prover.js | Create new CRX authority_boundary_prover.ts | HIGH |
 
-### From CRX Runtime (Infra-Dependent Authorities)
+### From PingFyd Runtime (Infra-Dependent Authorities)
 
 | Authority | Source File | Reuse Target | Confidence |
 |-----------|-------------|--------------|------------|
@@ -58,7 +58,7 @@
 
 ## Replay-Critical Authorities
 
-### CRX Runtime (Critical Gaps)
+### PingFyd Runtime (Critical Gaps)
 
 | Authority | Replay Criticality | Gap | Source |
 |-----------|-------------------|-----|--------|
@@ -67,8 +67,8 @@
 | dag_validator.ts | CRITICAL | No indirect cycle detection | runtime/kernel/commit-service/src/validation/dag_validator.ts |
 | event_log.ts | CRITICAL | No event envelope structure | runtime/kernel/commit-service/src/events/event_log.ts |
 | commit_controller.ts | CRITICAL | No replay verification | runtime/kernel/commit-service/src/api/commit_controller.ts |
-| CRX runtime | CRITICAL | No replay system | None (missing) |
-| CRX runtime | CRITICAL | No execution integrity auditor | None (missing) |
+| PingFyd runtime | CRITICAL | No replay system | None (missing) |
+| PingFyd runtime | CRITICAL | No execution integrity auditor | None (missing) |
 
 ### JS.txt Archive (Complete Authorities)
 
@@ -102,7 +102,7 @@
 | snapshot_lineage_integrity_guard.js | PURE (no external state) | extracted/js_txt/snapshot_lineage_integrity_guard.js |
 | authority_boundary_prover.js | PURE (no external state) | extracted/js_txt/authority_boundary_prover.js |
 
-### From CRX Runtime (Infra-Dependent)
+### From PingFyd Runtime (Infra-Dependent)
 
 | Authority | Purity | Source |
 |-----------|--------|--------|
@@ -114,7 +114,7 @@
 
 ## Infra-Dependent Authorities
 
-### CRX Runtime (All Infra-Coupled)
+### PingFyd Runtime (All Infra-Coupled)
 
 | Authority | Infra Dependency | Source |
 |-----------|------------------|--------|
@@ -134,13 +134,13 @@
 
 | Candidate | Extract To | Risk | Action |
 |-----------|------------|------|--------|
-| canonical_fingerprint_service.js | CRX runtime/kernel/commit-service/src/engines/canonical_fingerprint_service.ts | LOW | EXTRACT |
-| deterministic_replay_harness.js | CRX runtime/kernel/commit-service/src/engines/replay_engine.ts | LOW | EXTRACT |
-| formal_invariant_graph_verifier.js | CRX runtime/kernel/commit-service/src/validation/invariant_graph_verifier.ts | LOW | EXTRACT |
-| execution_integrity_auditor.js | CRX runtime/kernel/commit-service/src/auditors/execution_integrity_auditor.ts | LOW | EXTRACT |
-| structural_graph_builder.js | CRX runtime/kernel/commit-service/src/engines/structural_graph_builder.ts | LOW | EXTRACT |
-| snapshot_lineage_integrity_guard.js | CRX runtime/kernel/commit-service/src/guards/snapshot_lineage_guard.ts | LOW | EXTRACT |
-| authority_boundary_prover.js | CRX runtime/kernel/commit-service/src/provers/authority_boundary_prover.ts | LOW | EXTRACT |
+| canonical_fingerprint_service.js | PingFyd runtime/kernel/commit-service/src/engines/canonical_fingerprint_service.ts | LOW | EXTRACT |
+| deterministic_replay_harness.js | PingFyd runtime/kernel/commit-service/src/engines/replay_engine.ts | LOW | EXTRACT |
+| formal_invariant_graph_verifier.js | PingFyd runtime/kernel/commit-service/src/validation/invariant_graph_verifier.ts | LOW | EXTRACT |
+| execution_integrity_auditor.js | PingFyd runtime/kernel/commit-service/src/auditors/execution_integrity_auditor.ts | LOW | EXTRACT |
+| structural_graph_builder.js | PingFyd runtime/kernel/commit-service/src/engines/structural_graph_builder.ts | LOW | EXTRACT |
+| snapshot_lineage_integrity_guard.js | PingFyd runtime/kernel/commit-service/src/guards/snapshot_lineage_guard.ts | LOW | EXTRACT |
+| authority_boundary_prover.js | PingFyd runtime/kernel/commit-service/src/provers/authority_boundary_prover.ts | LOW | EXTRACT |
 
 ---
 
@@ -203,7 +203,7 @@
 
 ## Exact Files to Extend
 
-### CRX Runtime Files to Extend
+### PingFyd Runtime Files to Extend
 
 | File | Extend With | Purpose |
 |------|-------------|---------|
@@ -216,7 +216,7 @@
 
 ## Exact Files NEVER to Modify
 
-### CRX Runtime Files (Read-Only)
+### PingFyd Runtime Files (Read-Only)
 
 | File | Reason |
 |------|--------|
@@ -248,7 +248,7 @@
 ## Evidence Summary
 
 **TOTAL EVIDENCE ANALYZED:**
-- CRX Runtime: 12 files
+- PingFyd Runtime: 12 files
 - JS.txt Archive: 59 modules
 - Schema Files: 9 files
 - Constitutional Documents: 50+ files
@@ -259,12 +259,12 @@
 - Primary Law (REUSE BEFORE CREATE) is fully satisfied
 
 **KERNEL PURITY STATUS:**
-- CRX Runtime: NOT PURE - 7 infra dependencies
+- PingFyd Runtime: NOT PURE - 7 infra dependencies
 - JS.txt Archive: PURE - 0 infra dependencies
 - Extraction required to achieve kernel purity
 
 **REPLAY CRITICALITY STATUS:**
-- CRX Runtime: CRITICAL GAPS - missing domain separation, cycle detection, replay system
+- PingFyd Runtime: CRITICAL GAPS - missing domain separation, cycle detection, replay system
 - JS.txt Archive: COMPLETE - all replay-critical authorities exist
 - Extraction required to achieve replay completeness
 
@@ -274,4 +274,4 @@
 - Consolidation required to eliminate conflicts
 
 **CONCLUSION:**
-All constitutional authorities already exist in JS.txt archive. CRX runtime has critical gaps in replay-critical authorities and kernel purity. Extraction from JS.txt archive is required to achieve constitutional compliance. No new authorities need to be created. Primary Law (REUSE BEFORE CREATE) is fully satisfied.
+All constitutional authorities already exist in JS.txt archive. PingFyd runtime has critical gaps in replay-critical authorities and kernel purity. Extraction from JS.txt archive is required to achieve constitutional compliance. No new authorities need to be created. Primary Law (REUSE BEFORE CREATE) is fully satisfied.
