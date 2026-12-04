@@ -2,7 +2,7 @@
 **Version:** Pre-Replay Execution  
 **Classification:** Forensics (Read-Only)
 
-This document maps the conflicting assumptions and models between the active CRX runtime and the specifications.
+This document maps the conflicting assumptions and models between the active PingFyd runtime and the specifications.
 
 ---
 
