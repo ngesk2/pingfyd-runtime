@@ -33,7 +33,7 @@
 
 **EVIDENCE:**
 - deterministic_replay_harness.js: Has full replay system with deterministic ordering, fingerprint verification, state reconstruction, transcript generation
-- CRX runtime: Has no replay capability
+- PingFyd runtime: Has no replay capability
 
 **CONFLICT:** None - CRX has no replay system
 
@@ -68,7 +68,7 @@
 - formal_invariant_graph_verifier.js: Has full cycle detection (DFS-based), required edge verification, forbidden edge detection, graph fingerprinting
 - dag_validator.ts: Has direct self-loop detection, duplicate parent detection (no indirect cycle detection, no graph fingerprinting)
 - execution_integrity_auditor.js: Has snapshot verification, scheduler binding validation, execution ID recomputation, artifact fingerprint verification
-- CRX runtime: Has no execution integrity auditor
+- PingFyd runtime: Has no execution integrity auditor
 
 **CONFLICT:** CRITICAL - dag_validator.ts lacks full cycle detection and graph fingerprinting
 
@@ -86,7 +86,7 @@
 - structural_graph_builder.js: Has deterministic node generation, domain-separated node identity, span validation, acyclic structure enforcement
 - formal_invariant_graph_verifier.js: Has full cycle detection, required edge verification, forbidden edge detection, graph fingerprinting
 - dag_validator.ts: Has direct self-loop detection, duplicate parent detection (no indirect cycle detection, no graph fingerprinting)
-- CRX runtime: Has no structural graph builder, no snapshot lineage guard
+- PingFyd runtime: Has no structural graph builder, no snapshot lineage guard
 
 **CONFLICT:** CRITICAL - dag_validator.ts lacks full lineage validation
 
@@ -122,7 +122,7 @@
 - execution_integrity_auditor.js: Has snapshot verification, scheduler binding validation, execution ID recomputation, artifact fingerprint verification, drift classification
 - determinism_stress_harness.js: Has determinism stress testing
 - structural_identity_stability_test_suite.js: Has structural identity stability testing
-- CRX runtime: Has no audit system, no determinism testing, no stability testing
+- PingFyd runtime: Has no audit system, no determinism testing, no stability testing
 
 **CONFLICT:** None - CRX has no audit system
 
