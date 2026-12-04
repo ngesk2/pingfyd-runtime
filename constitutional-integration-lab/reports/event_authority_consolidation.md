@@ -12,7 +12,7 @@
 **FINDING: MULTIPLE COMPETING EVENT SCHEMAS EXIST**
 
 Multiple event schemas exist across different domains with no single canonical event authority. Event definitions are scattered across:
-- CRX runtime: `event_log.ts` (minimal event logging)
+- PingFyd runtime: `event_log.ts` (minimal event logging)
 - JS.txt archive: No explicit event schema modules
 - External schemas: `audit-event.schema.json`, `claim.schema.json`, `decision.schema.json`, `argument-graph.schema.json`
 - CascadeProjects: `canonical-event-envelope.json` (proposed)
@@ -33,7 +33,7 @@ Multiple event schemas exist across different domains with no single canonical e
 - Event fingerprinting
 
 ### Search Locations
-- CRX runtime: `event_log.ts`
+- PingFyd runtime: `event_log.ts`
 - JS.txt archive: 59 modules (searched for event-related modules)
 - External schemas: CRX knowledge/vos, Codex archives, CascadeProjects
 
@@ -45,14 +45,14 @@ Multiple event schemas exist across different domains with no single canonical e
 
 | Authority | Location | Primary Authority | Replay Sensitivity | Status |
 |-----------|----------|-------------------|-------------------|--------|
-| `event_log.ts` | CRX runtime | event | CRITICAL | MINIMAL |
+| `event_log.ts` | PingFyd runtime | event | CRITICAL | MINIMAL |
 | `audit-event.schema.json` | CRX knowledge/vos | event | MEDIUM | COMPLETE |
 | `claim.schema.json` | CRX knowledge | event | MEDIUM | DOMAIN-SPECIFIC |
 | `decision.schema.json` | CRX knowledge | event | MEDIUM | DOMAIN-SPECIFIC |
 | `argument-graph.schema.json` | CRX knowledge/vos | event | MEDIUM | DOMAIN-SPECIFIC |
 | `canonical-event-envelope.json` | CascadeProjects | event | HIGH | PROPOSED |
 
-### CRX Runtime Event Authority: `event_log.ts`
+### PingFyd Runtime Event Authority: `event_log.ts`
 
 **MODULE:** `runtime/kernel/commit-service/src/events/event_log.ts`
 
@@ -186,7 +186,7 @@ Multiple event schemas exist across different domains with no single canonical e
 
 **STATUS:** PROPOSED (not implemented)
 
-**NOTE:** This is the proposed canonical event envelope from CascadeProjects but is not currently implemented in the CRX runtime.
+**NOTE:** This is the proposed canonical event envelope from CascadeProjects but is not currently implemented in the PingFyd runtime.
 
 ### JS.txt Archive Event Modules
 
@@ -362,7 +362,7 @@ Based on PHASE B specification and consolidation analysis:
 **Rationale:**
 - Multiple competing event schemas exist across different domains
 - No single canonical event authority
-- CRX runtime event_log.ts is minimal and lacks replay-safe features
+- PingFyd runtime event_log.ts is minimal and lacks replay-safe features
 - External schemas are domain-specific and not unified
 - No event envelope structure with replay guarantees
 - No event validation or fingerprinting
