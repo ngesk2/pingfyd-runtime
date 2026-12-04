@@ -56,7 +56,7 @@
 | Field | Value |
 |-------|-------|
 | Branch | `audit-hardening` |
-| Remote | `https://github.com/ngesk2/crx-runtime.git` |
+| Remote | `https://github.com/ngesk2/pingfyd-runtime.git` |
 | Tracking | `origin/audit-hardening` — **ahead by 3 commits** |
 | Unpushed commits | `10353c8` add .gitignore, `5e6c82e` fix canonicalization, `f4f9e96` remove dead freeze-audit files |
 | Git user (local) | `Nolan` / `nolan@local` |
@@ -81,7 +81,7 @@
 
 | Signal | Value | Classification |
 |--------|-------|----------------|
-| Remote URL | `ngesk2/crx-runtime` | **FACT** |
+| Remote URL | `ngesk2/pingfyd-runtime` | **FACT** |
 | Docker Hub credential user | `ngeske` | **FACT** (Credential Manager target only) |
 | Global git user.name | Not configured | **FACT** |
 | Global git user.email | Not configured | **FACT** |
