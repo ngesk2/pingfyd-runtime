@@ -1,4 +1,4 @@
-# Contributing to crx-runtime
+# Contributing to pingfyd-runtime
 
 CRX is a solo, early-stage project maintained by [PingFyd](https://pingfyd.com). Contributions are welcome, and the bar is specific: this is a deterministic system, and every change has to keep it one. Please read this file and the relevant parts of [`CRX_CONSTITUTION.md`](CRX_CONSTITUTION.md) before opening a pull request.
 
