@@ -9,9 +9,9 @@
 
 ## EXECUTIVE SUMMARY
 
-**FINDING: CRX RUNTIME HAS INFRASTRUCTURE DEPENDENCIES**
+**FINDING: PINGFYD RUNTIME HAS INFRASTRUCTURE DEPENDENCIES**
 
-The CRX runtime has infrastructure dependencies that violate kernel purity:
+The PingFyd runtime has infrastructure dependencies that violate kernel purity:
 1. **Express** — HTTP server framework (infrastructure coupling)
 2. **PostgreSQL** — Database persistence (infrastructure coupling)
 
@@ -33,7 +33,7 @@ The JS.txt archive modules are PURE (no infrastructure dependencies).
 - HTTP contracts
 
 ### Search Locations
-- CRX runtime: All TypeScript modules
+- PingFyd runtime: All TypeScript modules
 - JS.txt archive: All 59 JavaScript modules
 
 ---
@@ -44,11 +44,11 @@ The JS.txt archive modules are PURE (no infrastructure dependencies).
 
 | Dependency | Location | Type | Impact | Status |
 |------------|----------|------|--------|--------|
-| Express | CRX runtime (commit_controller.ts) | HTTP server | HIGH | INFRA-COUPLED |
-| PostgreSQL | CRX runtime (event_log.ts, artifact_store.ts, lineage_store.ts) | Database | HIGH | INFRA-COUPLED |
+| Express | PingFyd runtime (commit_controller.ts) | HTTP server | HIGH | INFRA-COUPLED |
+| PostgreSQL | PingFyd runtime (event_log.ts, artifact_store.ts, lineage_store.ts) | Database | HIGH | INFRA-COUPLED |
 | None | JS.txt archive (all 59 modules) | Pure | NONE | PURE |
 
-### CRX Runtime Infrastructure Dependencies
+### PingFyd Runtime Infrastructure Dependencies
 
 #### Express HTTP Server
 
@@ -143,14 +143,14 @@ The JS.txt archive modules are PURE (no infrastructure dependencies).
 
 | Module | Location | Infrastructure | Kernel Logic | Separation Required |
 |--------|----------|----------------|--------------|---------------------|
-| commit_controller.ts | CRX runtime | Express | Commit pipeline, identity, lineage, events | YES |
-| event_log.ts | CRX runtime | PostgreSQL | Event persistence | YES |
-| artifact_store.ts | CRX runtime | PostgreSQL | Artifact persistence | YES |
-| lineage_store.ts | CRX runtime | PostgreSQL | Lineage persistence | YES |
+| commit_controller.ts | PingFyd runtime | Express | Commit pipeline, identity, lineage, events | YES |
+| event_log.ts | PingFyd runtime | PostgreSQL | Event persistence | YES |
+| artifact_store.ts | PingFyd runtime | PostgreSQL | Artifact persistence | YES |
+| lineage_store.ts | PingFyd runtime | PostgreSQL | Lineage persistence | YES |
 
 ### Gap Analysis
 
-| Requirement | CRX Runtime | JS.txt Archive |
+| Requirement | PingFyd Runtime | JS.txt Archive |
 |-------------|-------------|----------------|
 | Pure kernel modules | ❌ NO (infra-coupled) | ✅ YES (all pure) |
 | Infrastructure adapters | ❌ NO (mixed) | ❌ NO (no infra) |
@@ -291,12 +291,12 @@ interface InfrastructureAdapter {
 ### CONSTITUTIONAL KERNEL PURITY ENFORCEMENT STATUS: **REQUIRED**
 
 **Rationale:**
-- CRX runtime has infrastructure dependencies
-- CRX runtime modules are infra-coupled
+- PingFyd runtime has infrastructure dependencies
+- PingFyd runtime modules are infra-coupled
 - No kernel/infra separation
 - JS.txt archive modules are pure
-- No pure kernel authorities in CRX runtime
-- No infrastructure adapters in CRX runtime
+- No pure kernel authorities in PingFyd runtime
+- No infrastructure adapters in PingFyd runtime
 
 ### IMPLICATIONS
 
