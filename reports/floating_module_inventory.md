@@ -13,7 +13,7 @@
 
 ## FLOATING IN ARCHIVE (Extracted JS.txt) — 59 MODULES
 
-All 59 extracted JS.txt modules are floating with respect to the active CRX runtime. None are imported by any runtime TypeScript file.
+All 59 extracted JS.txt modules are floating with respect to the active PingFyd runtime. None are imported by any runtime TypeScript file.
 
 ### By Subsystem
 
