@@ -12,6 +12,46 @@ These come from the repository's own constitutional documents, not from preferen
 4. **History is append-only.** Never rewrite, delete, or overwrite recorded events. Corrections are new events and recorded policy decisions.
 5. **The constitution is frozen.** `CRX_CONSTITUTION.md` (CRX-CONST-KERNEL-3.5A) changes only through a constitutional amendment. Implementation that contradicts a root axiom is non-conformant, however convenient.
 
+## The Rule of One
+
+Every capability has exactly one constitutional owner: one identity
+authority, one canonicalization and hash authority, one journal,
+one evidence mint, one namespace binder, one projection path, one
+admission gate. Before adding a component, apply the boundary test
+in order:
+
+1. Capability: can it independently exercise a capability an
+   authority already owns, or define competing truth in that
+   domain? Then it is a second implementation and does not land.
+2. Consumption: does it reach the capability only through the
+   authority of record, adding no semantics of its own? Then it is
+   a legitimate specialization or adapter.
+3. Bypass: does any path in it reach the underlying capability
+   without the authority (its own client, its own serializer, its
+   own id minting)? Then the path closes or the change does not
+   land.
+
+Nine primitives are fenced from replacement entirely (see
+docs/ARCHITECTURE.md). Work on a primitive moves as a determination,
+with the old form preserved and citable, never as a swap.
+
+## Behavior preservation before consolidation
+
+When a better implementation exists, the order is fixed: clone it,
+wire it in, test it against the incumbent's behavior, and only then
+remove the superseded form. A replacement lands only when its
+behavior is proven against the primitive it consumes. A smaller
+system that does less is not an improvement; it is a regression
+with good posture.
+
+## Deadness proven before deletion
+
+Nothing is deleted because it looks old. Deadness is proven first:
+no consumer, no invocation path, no operator use, checked against
+both the module graph and the operator's actual invocation forms.
+Deletion follows the proof, never precedes it, and custody material
+is archived before it is deleted.
+
 ## Running the project
 
 Prerequisites: Node.js 18 and Docker.
@@ -36,6 +76,13 @@ The Replay Integrity workflow (`.github/workflows/replay-integrity.yml`) enforce
 - Canonicalization changes are identity law changes. If you touch normalization, say so in the pull request title and expect the identity consequences to be reviewed as a constitutional matter.
 - Lineage edges must keep the graph acyclic, with no duplicate parent edge for the same child.
 
+Constitutional outputs must not depend on the machine, the locale,
+insertion order, database iteration order, or a timestamp that was
+not part of the input. If nondeterminism is intentional, it is
+explicit and kept outside deterministic outputs. Same causal
+history, same canonical state, same hash: that is a product
+guarantee here, not an implementation detail.
+
 ## Evidence expectations
 
 A pull request is reviewable when it carries its evidence:
@@ -44,6 +91,35 @@ A pull request is reviewable when it carries its evidence:
 - **What you verified.** Name the commands you ran and their outcomes (dependency validator, replay tests, compose stack boot, schema init). "It works" is not evidence; output is.
 - **Scope honesty.** State what the change does not do. If a piece is stubbed, speculative, or untested, say so in the pull request body.
 - **Constitutional trace.** If the change touches a root fact class or an authority boundary, cite the axiom or authority section it conforms to.
+
+Status language is exact: INTENDED, IMPLEMENTED, TESTED, DEPLOYED, INDEPENDENTLY ACCEPTED, or HELD-UNKNOWN, and a contribution never claims a rung it did not earn. A failed or empty result is reported as what it is; a failure is never converted into an empty or successful-looking result, and when something fails, the return names what failed, the root cause, and the re-run outcome. Hashes and identifiers are computed at the source or copied from tool output, never completed from memory.
+
+## Serving changes land through windows
+
+Nothing edits the serving stack in place. A serving change is a
+window: a named packet, a build from a named tree, per-file hash
+verification inside the image, an isolated boot, verification, a
+swap that keeps the previous container as the rollback anchor,
+verification against the serving container, and a deployment
+record that attests the image and revision that actually ran.
+Unattested output is quarantined and never promoted. The window
+discipline is described in docs/SETUP.md.
+
+## Documentation rules
+
+- No em dashes in committed docs or copy. Use commas, colons, or
+  parentheses. This is a project rule, checked before a doc lands.
+- Docs describe the system as it stands, sourced from the record.
+  A claim with no record behind it does not go in.
+- Records are append-only. A correction lands as a new entry naming
+  the one it corrects; history is never rewritten to look cleaner.
+
+## Scope of a change
+
+One named defect, one bounded fix, one receipt. Bundled cleanups
+hide regressions; if a change needs a second defect to justify
+itself, it is two changes. Keep the diff at the size the defect
+requires, and say plainly what the change does not do.
 
 ## Reporting bugs and requesting features
 
