@@ -37,7 +37,7 @@ services:
     environment:
       - POSTGRES_DB=crx_runtime
       - POSTGRES_USER=crx_user
-      - POSTGRES_PASSWORD=crx_password
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD}
     volumes:
       - postgres-data:/var/lib/postgresql/data
       - ./certification/reports/postgres_schema_freeze.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro

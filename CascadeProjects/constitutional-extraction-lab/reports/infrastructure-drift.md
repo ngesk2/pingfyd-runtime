@@ -336,7 +336,7 @@ volumes:
 ```bash
 # Database Configuration
 DATABASE_URL=postgresql://crx:password@localhost:5432/crx
-POSTGRES_PASSWORD=password
+POSTGRES_PASSWORD=REDACTED-ITEM-645
 
 # Server Configuration
 PORT=8080
