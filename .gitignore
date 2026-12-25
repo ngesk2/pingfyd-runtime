@@ -1,0 +1,4 @@
+# Cursor local state: agent transcripts and skill caches are
+# workstation material, never repo content (security cure 2026-12-25).
+.cursor/projects/
+.cursor/skills-cursor/
