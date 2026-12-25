@@ -12,7 +12,7 @@ FILENAME_PATTERNS = [
     re.compile(r"(?i)client_secret"), re.compile(r"\.pem$"), re.compile(r"\.key$"),
     re.compile(r"(^|/)id_rsa"), re.compile(r"(?i)\.npmrc$"), re.compile(r"(?i)\.pypirc$"),
 ]
-FILENAME_ALLOW = re.compile(r"(?i)(\.example|\.sample|\.template|credential_gate)")
+FILENAME_ALLOW = re.compile(r"(?i)(\.example|\.sample|\.template|credential[_-]gate)")
 CONTENT_PATTERNS = {
     "hf_token": re.compile(r"hf_[A-Za-z0-9]{20,}"),
     "github_token": re.compile(r"gh[pousr]_[A-Za-z0-9]{20,}"),
