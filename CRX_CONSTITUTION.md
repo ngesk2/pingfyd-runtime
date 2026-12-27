@@ -1,15 +1,15 @@
 # CRX Constitutional Kernel Specification
 
-**Phase:** 3.5A — Constitutional Freeze  
+**Phase:** 3.5A: Constitutional Freeze  
 **Status:** FROZEN  
 **Scope:** Constitutional law only. No migration, extraction, infrastructure, repository layout, or implementation.  
 **Supersedes:** All informal kernel descriptions for purposes of extraction and implementation conformance.
 
 ---
 
-# PHASE 1 — CONSTITUTIONAL AXIOMS
+# PHASE 1: CONSTITUTIONAL AXIOMS
 
-## Axiom 1 — Identity Determinism
+## Axiom 1: Identity Determinism
 
 **AXIOM:** Identical content under identical identity rules yields identical identity. Identity assignment is a pure function of content and declared identity law.
 
@@ -19,7 +19,7 @@
 
 ---
 
-## Axiom 2 — Lineage Acyclicity
+## Axiom 2: Lineage Acyclicity
 
 **AXIOM:** Lineage forms a directed acyclic graph. No artifact may be its own ancestor. No duplicate parent edge may exist for the same child.
 
@@ -29,7 +29,7 @@
 
 ---
 
-## Axiom 3 — Event Append-Only Sovereignty
+## Axiom 3: Event Append-Only Sovereignty
 
 **AXIOM:** Constitutional history is recorded exclusively through append-only events. Past events are never altered, deleted, or overwritten.
 
@@ -39,7 +39,7 @@
 
 ---
 
-## Axiom 4 — Replay Determinism
+## Axiom 4: Replay Determinism
 
 **AXIOM:** Given the minimum replay set and a bounded point in constitutional time, state reconstruction is deterministic. Two independent reconstructions yield identical constitutional facts.
 
@@ -49,7 +49,7 @@
 
 ---
 
-## Axiom 5 — Policy Primacy on Mutation
+## Axiom 5: Policy Primacy on Mutation
 
 **AXIOM:** No constitutional mutation may take effect without an explicit, recorded policy decision authorizing it.
 
@@ -59,7 +59,7 @@
 
 ---
 
-## Axiom 6 — State Is Derived, Not Authoritative
+## Axiom 6: State Is Derived, Not Authoritative
 
 **AXIOM:** Constitutional state at any moment is a projection of recorded events, lineage, and policy decisions. State never overrides its substrate.
 
@@ -69,7 +69,7 @@
 
 ---
 
-## Axiom 7 — Separation of Recording and Reconstruction
+## Axiom 7: Separation of Recording and Reconstruction
 
 **AXIOM:** Recording what happened and reconstructing what it means are distinct constitutional acts. Neither may silently subsume the other.
 
@@ -79,7 +79,7 @@
 
 ---
 
-## Axiom 8 — Witness Is Verification, Not Origin
+## Axiom 8: Witness Is Verification, Not Origin
 
 **AXIOM:** A witness attests that a binding between content, identity, and constitutional context holds. A witness does not create content, identity, lineage, or policy.
 
@@ -89,7 +89,7 @@
 
 ---
 
-# PHASE 2 — ROOT CONCEPT DEFINITIONS
+# PHASE 2: ROOT CONCEPT DEFINITIONS
 
 ## Actor
 
@@ -143,7 +143,7 @@
 
 **NAME:** Witness
 
-**DEFINITION:** A verifiable attestation that a specific binding holds—typically between content, identity, lineage position, or event sequence—at the time of attestation.
+**DEFINITION:** A verifiable attestation that a specific binding holds, typically between content, identity, lineage position, or event sequence, at the time of attestation.
 
 **NOT DEFINITION:** Not the content itself. Not identity assignment. Not lineage creation. Not policy judgment. Not a substitute for event recording.
 
@@ -187,7 +187,7 @@
 
 ---
 
-# PHASE 3 — AUTHORITY JURISDICTION
+# PHASE 3: AUTHORITY JURISDICTION
 
 ## Identity Authority
 
@@ -203,7 +203,7 @@
 
 **CONSUMES:** Artifact content. Declared identity law version.
 
-**MERGE NOTE — Canonicalization:** Canonicalization is **not** an independent authority. It is the normalization phase **owned by Identity** that precedes identity assignment. Separation of normalization from fingerprinting is an implementation invariant, not a separate constitutional jurisdiction.
+**MERGE NOTE: Canonicalization:** Canonicalization is **not** an independent authority. It is the normalization phase **owned by Identity** that precedes identity assignment. Separation of normalization from fingerprinting is an implementation invariant, not a separate constitutional jurisdiction.
 
 ---
 
@@ -289,7 +289,7 @@
 
 ---
 
-## Witness — Merged Authority
+## Witness: Merged Authority
 
 **AUTHORITY:** Witness *(eliminated as independent authority)*
 
@@ -299,7 +299,7 @@
 
 ---
 
-## Canonicalization — Merged Authority
+## Canonicalization: Merged Authority
 
 **AUTHORITY:** Canonicalization *(eliminated as independent authority)*
 
@@ -309,7 +309,7 @@
 
 ---
 
-# PHASE 4 — FACT TAXONOMY
+# PHASE 4: FACT TAXONOMY
 
 ## Content
 
@@ -321,7 +321,7 @@
 
 **CREATED BY:** Actor action recorded as event, subject to policy
 
-**RECONSTRUCTABLE:** Yes — from persisted content or content-addressed storage referenced by identity
+**RECONSTRUCTABLE:** Yes: from persisted content or content-addressed storage referenced by identity
 
 ---
 
@@ -335,7 +335,7 @@
 
 **CREATED BY:** Identity Authority
 
-**RECONSTRUCTABLE:** Yes — deterministically from content + identity law version
+**RECONSTRUCTABLE:** Yes: deterministically from content + identity law version
 
 ---
 
@@ -349,7 +349,7 @@
 
 **CREATED BY:** Identity Authority (generation); Replay Authority (verification outcome)
 
-**RECONSTRUCTABLE:** Yes — from content, identity law, and attestation law; verification is replay-derived
+**RECONSTRUCTABLE:** Yes: from content, identity law, and attestation law; verification is replay-derived
 
 ---
 
@@ -363,7 +363,7 @@
 
 **CREATED BY:** Lineage Authority upon authorized event
 
-**RECONSTRUCTABLE:** Yes — from persisted lineage edge set
+**RECONSTRUCTABLE:** Yes: from persisted lineage edge set
 
 ---
 
@@ -377,7 +377,7 @@
 
 **CREATED BY:** Event Recording Authority
 
-**RECONSTRUCTABLE:** Yes — from append-only event sequence
+**RECONSTRUCTABLE:** Yes: from append-only event sequence
 
 ---
 
@@ -391,7 +391,7 @@
 
 **CREATED BY:** Policy Authority
 
-**RECONSTRUCTABLE:** Yes — from policy law version + evaluated inputs recorded in event substrate
+**RECONSTRUCTABLE:** Yes: from policy law version + evaluated inputs recorded in event substrate
 
 ---
 
@@ -405,11 +405,11 @@
 
 **CREATED BY:** State Authority via Replay Authority
 
-**RECONSTRUCTABLE:** Yes — always and only from minimum replay set
+**RECONSTRUCTABLE:** Yes: always and only from minimum replay set
 
 ---
 
-# PHASE 5 — REPLAY LAW
+# PHASE 5: REPLAY LAW
 
 ## Constitutional Requirement
 
@@ -425,16 +425,16 @@ Deterministic reconstruction requires sufficient information to:
 
 | Element | Constitutional Justification |
 |---------|------------------------------|
-| **Complete event sequence** | Axiom 3 — history is append-only events; without total ordering of occurrences, constitutional time is undefined |
-| **Artifact content or content-addressed retrievals for all referenced identities** | Axiom 1 — identity is content-derived; reconstruction cannot resolve artifacts without content |
-| **Identity law version for each era** | Axiom 1 — identity determinism is versioned law, not implicit convention |
-| **Complete lineage edge set** | Axiom 2 — ancestry is constitutional fact; state without lineage is ungrounded |
-| **Policy law version for each era** | Axiom 5 — mutations require policy; replay must re-derive authorization, not assume it |
-| **Recorded policy decisions** | Axiom 5 — dispositions are facts, not recomputable opinions without recorded judgment context |
+| **Complete event sequence** | Axiom 3: history is append-only events; without total ordering of occurrences, constitutional time is undefined |
+| **Artifact content or content-addressed retrievals for all referenced identities** | Axiom 1: identity is content-derived; reconstruction cannot resolve artifacts without content |
+| **Identity law version for each era** | Axiom 1: identity determinism is versioned law, not implicit convention |
+| **Complete lineage edge set** | Axiom 2: ancestry is constitutional fact; state without lineage is ungrounded |
+| **Policy law version for each era** | Axiom 5: mutations require policy; replay must re-derive authorization, not assume it |
+| **Recorded policy decisions** | Axiom 5: dispositions are facts, not recomputable opinions without recorded judgment context |
 | **Claim records and dispositions** | Links propositional intent to authorized mutations; legitimacy chain is not inferable from events alone |
 | **Actor identity for each event** | Agency and authority chains require knowing who acted |
-| **Persisted witness attestations (when recorded)** | Axiom 8 — attestations are part of the integrity substrate when durably recorded |
-| **Declared reconstruction boundary** | Axiom 4 — determinism is bounded to a point in constitutional time |
+| **Persisted witness attestations (when recorded)** | Axiom 8: attestations are part of the integrity substrate when durably recorded |
+| **Declared reconstruction boundary** | Axiom 4: determinism is bounded to a point in constitutional time |
 
 **Explicit exclusions from minimum replay set:**
 - State projections (derived)
@@ -445,7 +445,7 @@ Deterministic reconstruction requires sufficient information to:
 
 ---
 
-# PHASE 6 — ELIMINATION TEST
+# PHASE 6: ELIMINATION TEST
 
 ## Identity
 
@@ -533,33 +533,33 @@ Deterministic reconstruction requires sufficient information to:
 
 ---
 
-# PHASE 7 — FINAL CONSTITUTION
+# PHASE 7: FINAL CONSTITUTION
 
 ## ROOT FACTS
 
-1. **Content** — durable constitutional payload
-2. **Identity** — deterministic address of content under declared law
-3. **Lineage Edge** — directed derivation between identities
-4. **Event Occurrence** — immutable record of constitutional action
-5. **Policy Decision** — recorded authorization or denial of mutation
-6. **Claim** — submitted proposition pending or completed disposition *(subsumed under event/policy substrate but retained as fact class because legitimacy chains require it)*
+1. **Content**: durable constitutional payload
+2. **Identity**: deterministic address of content under declared law
+3. **Lineage Edge**: directed derivation between identities
+4. **Event Occurrence**: immutable record of constitutional action
+5. **Policy Decision**: recorded authorization or denial of mutation
+6. **Claim**: submitted proposition pending or completed disposition *(subsumed under event/policy substrate but retained as fact class because legitimacy chains require it)*
 
 ## DERIVED FACTS
 
-1. **Witness** — attestation binding among root facts
-2. **State Projection** — current constitutional view at a boundary
+1. **Witness**: attestation binding among root facts
+2. **State Projection**: current constitutional view at a boundary
 
 ## ROOT AUTHORITIES
 
-1. **Identity** — owns normalization and identity law
-2. **Lineage** — owns DAG structure and legality
-3. **Event Recording** — owns append-only constitutional history
-4. **Replay** — owns deterministic reconstruction and integrity proof
-5. **Policy** — owns mutation authorization law
+1. **Identity**: owns normalization and identity law
+2. **Lineage**: owns DAG structure and legality
+3. **Event Recording**: owns append-only constitutional history
+4. **Replay**: owns deterministic reconstruction and integrity proof
+5. **Policy**: owns mutation authorization law
 
 ## DERIVED AUTHORITIES
 
-1. **State** — owns projection lifecycle; creates no root facts; consumes replay output only
+1. **State**: owns projection lifecycle; creates no root facts; consumes replay output only
 
 ## ELIMINATED AUTHORITIES
 
