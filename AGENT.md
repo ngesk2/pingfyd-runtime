@@ -4,7 +4,7 @@
 
 **Version:** 0.1  
 **Status:** Canonical Root Instruction  
-**Authority:** Repository Constitutional Layer — supreme law for all agent execution in this workspace
+**Authority:** Repository Constitutional Layer: supreme law for all agent execution in this workspace
 
 ---
 
@@ -20,10 +20,10 @@ When laws conflict, higher rows prevail.
 | 4 | `agents/agent_permissions.md` | Bounded agent permission matrix |
 | 5 | Domain specs under `knowledge/authoritative/` | Specialized constitutional layers |
 
-**Bridge documents (do not duplicate — read and canonicalize):**
-- `knowledge/derived/cos-mapping.md` — UCIA ↔ COS unification
-- `vos/cos/ARCHITECTURE.md`, `vos/cos/STRUCTURE.md` — COS layout
-- `vos/cos/refactoring/repository-cleanup-plan.md` — prior consolidation intent
+**Bridge documents (do not duplicate: read and canonicalize):**
+- `knowledge/derived/cos-mapping.md`: UCIA ↔ COS unification
+- `vos/cos/ARCHITECTURE.md`, `vos/cos/STRUCTURE.md`: COS layout
+- `vos/cos/refactoring/repository-cleanup-plan.md`: prior consolidation intent
 
 ---
 
@@ -48,7 +48,7 @@ This repository **IS**:
 - audit system
 - observability system
 
-All future capabilities derive from this foundation. Education, FERPA, pedagogy, humor transforms, and district ops are **domain layers** — never kernel layers.
+All future capabilities derive from this foundation. Education, FERPA, pedagogy, humor transforms, and district ops are **domain layers**: never kernel layers.
 
 ---
 
@@ -78,7 +78,7 @@ Before any implementation, ask: does this improve replayability, auditability, l
 
 ---
 
-## PRIMARY LAW — REUSE BEFORE CREATE
+## PRIMARY LAW: REUSE BEFORE CREATE
 
 Before creating **ANY** file:
 
@@ -167,7 +167,7 @@ Agents **may NOT:** mutate canonical truth directly, bypass policy, fabricate li
 Event → Policy → Assignment → Execution → Validation → Replay Check → Audit Event
 ```
 
-### Canonical Event Envelope (target — consolidate existing schemas into this)
+### Canonical Event Envelope (target: consolidate existing schemas into this)
 
 ```json
 {
@@ -214,7 +214,7 @@ All services boot from `docker compose up -d` **ONLY**. No ad hoc infrastructure
 
 Optional infrastructure requires justification.
 
-**Current reality:** `agents/docker-compose.yml` exists (4 agent services, broken — missing code/dirs). No `infra/`. Runtime expects external Postgres via `DATABASE_URL`. **Consolidate into `infra/`; do not add a third compose stack.**
+**Current reality:** `agents/docker-compose.yml` exists (4 agent services, broken: missing code/dirs). No `infra/`. Runtime expects external Postgres via `DATABASE_URL`. **Consolidate into `infra/`; do not add a third compose stack.**
 
 ---
 
@@ -306,7 +306,7 @@ Agents **must NEVER:**
 
 Permission matrix: `agents/agent_permissions.md`
 
-**Three agent ontologies exist today — canonicalize to one:**
+**Three agent ontologies exist today: canonicalize to one:**
 1. Docker agents (Planner/Refactor/Documentation/Governance) in `agents/`
 2. Creator workflow agents in `knowledge/derived/agent-workflow-topology.md`
 3. UCIA constitutional agents in `knowledge/authoritative/constitutional-agent-infrastructure.md`
@@ -380,7 +380,7 @@ RISK:
 
 ---
 
-## Current Phase — Infrastructure Consolidation
+## Current Phase: Infrastructure Consolidation
 
 **Phase 1 goal:** single deterministic local runtime via `docker compose up`.
 
@@ -418,6 +418,6 @@ The goal is **NOT** to create abstraction layers.
 
 The goal is to evolve this repository into:
 
-**A deterministic constitutional cognition substrate** where provenance, claims, decisions, facts, and rules form canonical truth — and everything else remains derived.
+**A deterministic constitutional cognition substrate** where provenance, claims, decisions, facts, and rules form canonical truth: and everything else remains derived.
 
 Coding agents are **workers inside a constitutional operating substrate**, not truth authorities.
