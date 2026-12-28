@@ -20,14 +20,15 @@ jobs:
         node-version: '18'
     
     - name: Install dependencies
-      working-directory: ./runtime/kernel/commit-service
+      working-directory: ./kernel/commit-service
       run: npm ci
     
     - name: Run dependency validator
-      run: npx ts-node tools/dependency-guard/dependency-validator.ts runtime/replay
+      working-directory: ./kernel/commit-service
+      run: npm run validate:replay -- ../../runtime/replay
     
     - name: Run replay tests
-      working-directory: ./runtime/kernel/commit-service
+      working-directory: ./kernel/commit-service
       run: npm run replay:test
     
     - name: Check for forbidden imports in replay kernel
@@ -64,8 +65,19 @@ jobs:
           echo "ERROR: Math.random found in replay kernel"
           exit 1
         fi
-        if grep -r "import(" runtime/replay/; then
-          echo "ERROR: Dynamic import found in replay kernel"
-          exit 1
-        fi
+        # TypeScript import types are erased. Reject executable import calls.
+        node <<'NODE'
+        const fs = require('node:fs')
+        const ts = require(require.resolve('typescript', { paths: ['./kernel/commit-service'] }))
+        for (const file of ts.sys.readDirectory('runtime/replay', ['.ts', '.js'])) {
+          const source = ts.createSourceFile(file, fs.readFileSync(file, 'utf8'), ts.ScriptTarget.Latest)
+          function visit(node) {
+            if (ts.isCallExpression(node) && node.expression.kind === ts.SyntaxKind.ImportKeyword) {
+              throw new Error('Dynamic import found in ' + file)
+            }
+            ts.forEachChild(node, visit)
+          }
+          visit(source)
+        }
+        NODE
         echo "SUCCESS: No forbidden imports found in replay kernel"

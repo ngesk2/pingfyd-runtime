@@ -7,7 +7,10 @@
     "test": "node --require ts-node/register --test test/*.test.cjs",
     "dev": "ts-node src/server.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
-    "validate:replay": "ts-node --project tsconfig.json --transpile-only ../../tools/dependency-guard/dependency-validator.ts"
+    "validate:replay": "ts-node --project tsconfig.json --transpile-only ../../tools/dependency-guard/dependency-validator.ts",
+    "replay:test": "node -r ts-node/register ../../tests/replay/replay.test.ts",
+    "replay:equivalence": "node test/replay-equivalence.cjs",
+    "prereplay:test": "npm run replay:equivalence"
   },
   "keywords": [],
   "author": "",
