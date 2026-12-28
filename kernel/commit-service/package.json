@@ -7,7 +7,10 @@
     "test": "node --require ts-node/register --test test/*.test.cjs",
     "dev": "ts-node src/server.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test:integration": "node --require ts-node/register --test test/*.integration.cjs",
     "validate:replay": "ts-node --project tsconfig.json --transpile-only ../../tools/dependency-guard/dependency-validator.ts",
+    "pretest": "for suite in identity commit bridge dag dependency-validator; do test -s \"test/$suite.test.cjs\" || exit 1; done",
+    "pretest:integration": "test -s test/commit.integration.cjs",
     "replay:test": "node -r ts-node/register ../../tests/replay/replay.test.ts",
     "replay:equivalence": "node test/replay-equivalence.cjs",
     "prereplay:test": "npm run replay:equivalence"
