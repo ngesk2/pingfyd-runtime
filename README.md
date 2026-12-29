@@ -42,6 +42,14 @@ See [docs/ROADMAP.md](docs/ROADMAP.md) for what is frozen, what is in progress, 
 
 See [CONTRIBUTING.md](CONTRIBUTING.md). New contributors can start with issues labeled [good first issue](https://github.com/ngesk2/pingfyd-runtime/labels/good%20first%20issue).
 
+## Where this fits: the Fyd protocol
+
+This runtime is the working core behind Fyd, an open protocol for business identity and distribution on the web. A Fyd object is a small, signed, portable unit: a business's identity, its live website, its current offer, and one primary action. Placed in another business's margins, the object is inventory the host owns and earns from, and distribution runs business to business on the protocol instead of reach rented from platforms.
+
+The protocol's rules are plain: signed objects, a claim lifecycle for placements, and receipts that prove what happened without ever becoming billing. This repo is where the runtime side of that protocol is built and verified in the open: deterministic replay, evidence attached to claims, and one canonical store per supply line.
+
+Two doors into the same protocol: build on it yourself, or have PingFyd build and run it for you. The object starts on your own site. The network is the point.
+
 ## Status
 
 Solo, early-stage, built in the open. The first public prerelease, v0.1.0, is published; see Releases. Start with CRX_CONSTITUTION.md and docs/.
